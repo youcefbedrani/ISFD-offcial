@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "title": "ISFD | Institut Supérieur de Formation Digitale — Algeria",
+    "description": "Private vocational training center in Algeria. Short practical 5-day courses with a certificate of participation."
+  },
+  "langName": "English",
+  "tagline": "Digital Higher Training Institute",
+  "nav": {
+    "home": "Home",
+    "courses": "Courses",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "bookNow": "Book Now",
+    "whatsapp": "WhatsApp",
+    "verify": "Verify a Certificate"
+  },
+  "hero": {
+    "badge": "Private Vocational Training Center — Algeria",
+    "title": "Your gateway to digital skills in Algeria",
+    "subtitle": "Short, practical 5-day professional courses (09:00–17:00) taught by experienced instructors — each course ends with an official certificate of participation.",
+    "ctaCourses": "Explore Courses",
+    "ctaBook": "Book Now",
+    "statsCourses": "72+ Courses",
+    "statsFields": "8 Fields",
+    "statsCert": "Certificate Included",
+    "statsGroups": "Small Groups (15 max)"
+  },
+  "about": {
+    "heading": "About ISFD",
+    "subtitle": "Who we are",
+    "text1": "ISFD (Institut Supérieur de Formation Digitale) is a private vocational training center in Algeria. We focus on practical, hands-on training that prepares you for the real job market.",
+    "text2": "Each course runs over 5 intensive days (09:00–17:00), combining theory with applied practice in small groups of no more than 15 students per room. On completion, every participant receives a certificate of participation."
+  },
+  "why": {
+    "heading": "Why Choose ISFD",
+    "subtitle": "Everything you need to succeed, in one place",
+    "items": [
+      {
+        "title": "Practical Training",
+        "desc": "Learn by doing — real projects, real scenarios, tools used by professionals."
+      },
+      {
+        "title": "Small Groups",
+        "desc": "Maximum 15 students per room for personalized attention and interaction."
+      },
+      {
+        "title": "Certificate of Participation",
+        "desc": "Receive an official certificate at the end of every 5-day course."
+      },
+      {
+        "title": "Flexible Schedule",
+        "desc": "Intensive 5-day format, 09:00–17:00, easy to fit into your week."
+      },
+      {
+        "title": "Modern Equipment",
+        "desc": "Fully equipped training rooms with projectors and whiteboards."
+      },
+      {
+        "title": "Accessible Locations",
+        "desc": "Easy to reach — training locations available across Algeria."
+      }
+    ]
+  },
+  "services": {
+    "heading": "Our Services",
+    "subtitle": "Training solutions for individuals and companies",
+    "items": [
+      {
+        "title": "Professional Short Courses",
+        "desc": "5-day intensive courses (09:00–17:00) covering the most in-demand digital skills."
+      },
+      {
+        "title": "Corporate Training",
+        "desc": "Custom training programs designed for companies and public organizations."
+      },
+      {
+        "title": "One-on-One Coaching",
+        "desc": "Optional individual coaching for a more personalized learning pace."
+      },
+      {
+        "title": "Career Guidance",
+        "desc": "Optional career guidance sessions to help you plan your next step."
+      }
+    ]
+  },
+  "popular": {
+    "heading": "Popular Courses",
+    "subtitle": "Our most requested training programs",
+    "viewAll": "View all 72 courses",
+    "learnMore": "Learn more",
+    "bookThis": "Book this course"
+  },
+  "duration": "5 days (09:00–17:00)",
+  "course": {
+    "price": "Price",
+    "days": "5 days",
+    "hours": "09:00–17:00",
+    "certificate": "Certificate of participation"
+  },
+  "how": {
+    "heading": "How It Works",
+    "subtitle": "From choosing a course to getting your certificate in 4 simple steps",
+    "items": [
+      {
+        "title": "Choose a Course",
+        "desc": "Browse our catalog of 72 courses and pick the one that fits your goals."
+      },
+      {
+        "title": "Contact Us / Book",
+        "desc": "Send us your booking by phone, WhatsApp, or the booking form."
+      },
+      {
+        "title": "Attend the Training",
+        "desc": "Join a 5-day intensive course (09:00–17:00) with hands-on practice."
+      },
+      {
+        "title": "Receive Your Certificate",
+        "desc": "Complete the course and get your official certificate of participation."
+      }
+    ]
+  },
+  "testimonials": {
+    "heading": "What Our Trainees Say",
+    "subtitle": "A few sample testimonials (replace with real ones)",
+    "sampleNote": "Sample testimonial",
+    "items": [
+      {
+        "name": "Amine B.",
+        "role": "Full-Stack Course Trainee",
+        "text": "A practical course that really helped me start coding. The small group made a huge difference."
+      },
+      {
+        "name": "Sara M.",
+        "role": "Digital Marketing Trainee",
+        "text": "Five intensive days packed with useful content. I got my certificate and started working right away."
+      },
+      {
+        "name": "Yacine K.",
+        "role": "Networking Course Trainee",
+        "text": "Clear explanations and real hands-on labs. Highly recommended for anyone starting in IT."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Ready to start learning?",
+    "subtitle": "Book your spot today — places are limited to 15 students per room.",
+    "bookNow": "Book Now",
+    "whatsapp": "Contact us on WhatsApp"
+  },
+  "contactInfo": {
+    "heading": "Get in Touch",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Opening Hours",
+    "hoursValue": "Sat–Thu: 09:00–18:00",
+    "addressValue": "Algeria",
+    "mapTitle": "Our location — Algeria"
+  },
+  "footer": {
+    "description": "Private vocational training center in Algeria. Practical 5-day professional courses with certificates of participation.",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved."
+  },
+  "coursesPage": {
+    "heading": "Our Courses",
+    "subtitle": "72 practical courses across 8 fields — filter by category, level, or search.",
+    "searchPlaceholder": "Search for a course…",
+    "allCategories": "All Categories",
+    "allLevels": "All Levels",
+    "results": "courses",
+    "noResults": "No courses found. Try changing your filters.",
+    "gridView": "Grid view",
+    "listView": "List view",
+    "bookThis": "Book this course"
+  },
+  "booking": {
+    "heading": "Book a Course",
+    "subtitle": "Fill in the form below and we will confirm your registration as soon as possible.",
+    "fullName": "Full Name",
+    "fullNamePh": "Your full name",
+    "phone": "Phone Number",
+    "phonePh": "Your phone number",
+    "email": "Email",
+    "emailPh": "Your email address",
+    "course": "Course",
+    "coursePh": "Select a course",
+    "startDate": "Preferred Start Date",
+    "notes": "Message / Notes",
+    "notesPh": "Any question or additional information…",
+    "submit": "Send Booking Request",
+    "sending": "Sending…",
+    "success": "Thank you! Your booking request has been sent. We will contact you shortly.",
+    "error": "Something went wrong. Please try again or contact us directly on WhatsApp.",
+    "orWhatsApp": "Or contact us directly on WhatsApp",
+    "whatsappMsg": "Hello ISFD, I would like to book a place in the course"
+  },
+  "contactPage": {
+    "heading": "Contact Us",
+    "subtitle": "We are here to help — send us a message or reach us directly.",
+    "name": "Name",
+    "namePh": "Your name",
+    "email": "Email",
+    "emailPh": "Your email",
+    "subject": "Subject",
+    "subjectPh": "Subject of your message",
+    "message": "Message",
+    "messagePh": "Your message…",
+    "submit": "Send Message",
+    "sending": "Sending…",
+    "success": "Thank you! Your message has been sent. We will reply as soon as possible.",
+    "error": "Something went wrong. Please try again or contact us on WhatsApp."
+  },
+  "aboutPage": {
+    "heading": "About ISFD",
+    "subtitle": "Institut Supérieur de Formation Digitale",
+    "missionTitle": "Our Mission",
+    "mission": "To provide accessible, practical, and professional digital training to youth across Algeria, closing the gap between education and the real needs of the job market.",
+    "visionTitle": "Our Vision",
+    "vision": "To become the reference training center for digital skills in Algeria, recognized for the quality of its programs and the success of its trainees.",
+    "facilitiesTitle": "Our Facilities",
+    "facilitiesSubtitle": "A modern training environment",
+    "facilities": [
+      {
+        "title": "3 Training Rooms",
+        "desc": "Each room is fully equipped with a projector and a whiteboard."
+      },
+      {
+        "title": "Small Groups",
+        "desc": "Maximum 15 students per room for effective learning."
+      },
+      {
+        "title": "Hands-On Learning",
+        "desc": "Practical exercises and real-world scenarios in every course."
+      }
+    ],
+    "instructorTitle": "Our Instructor",
+    "instructorName": "Your Instructor Name",
+    "instructorBio": "Experienced professional with years of practice in the digital field, passionate about teaching and sharing practical knowledge. (Placeholder bio — replace with the real instructor information.)",
+    "galleryTitle": "Gallery",
+    "gallerySubtitle": "A look inside our center",
+    "galleryPlaceholder": "Photo placeholder"
+  },
+  "levels": {
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "advanced": "Advanced"
+  },
+  "categories": {
+    "software": "Software & Web Development",
+    "networking": "Networking & Cybersecurity",
+    "data": "Data & Artificial Intelligence",
+    "marketing": "Digital Marketing & E-commerce",
+    "design": "Design & Creativity",
+    "erp": "ERP & Enterprise Management",
+    "cloud": "Cloud & Infrastructure",
+    "other": "Other Specialties"
+  },
+  "language": "Language",
+  "menu": "Menu",
+  "close": "Close",
+  "verifier": {
+    "heading": "Certificate Verification",
+    "subtitle": "Scan the QR code on your certificate or enter its number to verify its authenticity with ISFD Laghouat.",
+    "idle": "Enter a certificate number above, or open the link from the QR code printed on your certificate.",
+    "loading": "Checking certificate…",
+    "proud": "{{center}} is proud that {{name}} participated and successfully completed this training « {{formation}} » of {{duration}} ({{hours}}).",
+    "badge": "Verified & Authentic",
+    "badgeDesc": "This certificate was issued and digitally authorized by ISFD Laghouat, Algeria.",
+    "revoked": "Certificate Revoked",
+    "revokedDesc": "This certificate number has been revoked by ISFD Laghouat and is no longer valid. Contact the institute for more information.",
+    "notFound": "Certificate Not Found",
+    "notFoundDesc": "No certificate matches this number in the ISFD Laghouat registry. Please check the number and try again.",
+    "error": "Unable to verify right now. Please try again in a few moments.",
+    "lookupPh": "Certificate number, e.g. CERT-ISFD-2026-00014",
+    "lookupBtn": "Verify",
+    "print": "Print / Save PDF",
+    "shareHint": "Add this page link to your CV or LinkedIn profile — employers can open it to confirm your certificate is authentic and issued by ISFD.",
+    "official": "Official Diploma",
+    "duration": "Duration",
+    "hours": "Volume of hours",
+    "period": "Period",
+    "days": "days",
+    "hoursUnit": "hours",
+    "issuedAt": "Issued in {{city}}, on {{date}}",
+    "tel": "Tel: {{value}}",
+    "email": "Email: {{value}}",
+    "director": "The Director",
+    "num": "N°",
+    "verifyCaption": "Scan to verify authenticity",
+    "dName": "Student",
+    "dFormation": "Formation",
+    "dNumber": "Certificate N°",
+    "dIssue": "Issue date",
+    "tpl": {
+      "title_attestation_participation": "ATTESTATION OF PARTICIPATION",
+      "title_certificat_formation": "CERTIFICATE OF TRAINING",
+      "title_certificat_reussite": "CERTIFICATE OF SUCCESS",
+      "body_attestation_participation": "{center} is proud that {name}, born on {birth} in {place}, participated in this training with dedication and commitment:",
+      "body_certificat_formation": "{center} is proud that {name}, born on {birth} in {place}, has successfully completed this training program of {duration}, totaling {hours} of learning:",
+      "body_certificat_reussite": "{center} is proud that {name}, born on {birth} in {place}, has brilliantly succeeded this training program of {duration} with {hours} of learning:"
+    }
+  }
+}

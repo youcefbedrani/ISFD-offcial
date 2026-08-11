@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "title": "ISFD | Institut Supérieur de Formation Digitale — Algérie",
+    "description": "Centre privé de formation professionnelle en Algérie. Cours pratiques de 5 jours avec certificat de participation."
+  },
+  "langName": "Français",
+  "tagline": "Institut Supérieur de Formation Digitale",
+  "nav": {
+    "home": "Accueil",
+    "courses": "Formations",
+    "about": "À propos",
+    "services": "Services",
+    "contact": "Contact",
+    "bookNow": "Réserver",
+    "whatsapp": "WhatsApp",
+    "verify": "Vérifier un certificat"
+  },
+  "hero": {
+    "badge": "Centre Privé de Formation Professionnelle — Algérie",
+    "title": "Votre passerelle vers les compétences digitales en Algérie",
+    "subtitle": "Des cours professionnels pratiques de 5 jours (09h00–17h00) animés par des formateurs expérimentés — chaque formation se termine par un certificat de participation officiel.",
+    "ctaCourses": "Découvrir les formations",
+    "ctaBook": "Réserver",
+    "statsCourses": "72+ Formations",
+    "statsFields": "8 Domaines",
+    "statsCert": "Certificat Inclus",
+    "statsGroups": "Petits Groupes (15 max)"
+  },
+  "about": {
+    "heading": "À propos de l'ISFD",
+    "subtitle": "Qui sommes-nous",
+    "text1": "L'ISFD (Institut Supérieur de Formation Digitale) est un centre privé de formation professionnelle en Algérie. Nous misons sur une formation pratique qui vous prépare au marché de l'emploi réel.",
+    "text2": "Chaque formation se déroule sur 5 journées intensives (09h00–17h00), alliant théorie et pratique appliquée en petits groupes de 15 étudiants maximum par salle. À la fin, chaque participant reçoit un certificat de participation."
+  },
+  "why": {
+    "heading": "Pourquoi choisir l'ISFD",
+    "subtitle": "Tout ce qu'il vous faut pour réussir, au même endroit",
+    "items": [
+      {
+        "title": "Formation Pratique",
+        "desc": "Apprendre en faisant — projets réels, scénarios concrets, outils utilisés par les professionnels."
+      },
+      {
+        "title": "Petits Groupes",
+        "desc": "Maximum 15 étudiants par salle pour un suivi personnalisé et des échanges de qualité."
+      },
+      {
+        "title": "Certificat de Participation",
+        "desc": "Recevez un certificat officiel à la fin de chaque formation de 5 jours."
+      },
+      {
+        "title": "Horaires Flexibles",
+        "desc": "Format intensif de 5 jours, de 09h00 à 17h00, facile à intégrer dans votre semaine."
+      },
+      {
+        "title": "Équipement Moderne",
+        "desc": "Salles de formation entièrement équipées avec vidéoprojecteurs et tableaux blancs."
+      },
+      {
+        "title": "Emplacements accessibles",
+        "desc": "Facile d'accès — centres de formation disponibles dans toute l'Algérie."
+      }
+    ]
+  },
+  "services": {
+    "heading": "Nos Services",
+    "subtitle": "Des solutions de formation pour les particuliers et les entreprises",
+    "items": [
+      {
+        "title": "Formations Courtes Professionnelles",
+        "desc": "Formations intensives de 5 jours (09h00–17h00) couvrant les compétences digitales les plus demandées."
+      },
+      {
+        "title": "Formation pour Entreprises",
+        "desc": "Des programmes de formation sur mesure pour les entreprises et les organismes publics."
+      },
+      {
+        "title": "Coaching Individuel",
+        "desc": "Un coaching personnalisé optionnel pour un rythme d'apprentissage plus adapté."
+      },
+      {
+        "title": "Orientation Professionnelle",
+        "desc": "Des séances d'orientation optionnelles pour vous aider à planifier votre prochaine étape."
+      }
+    ]
+  },
+  "popular": {
+    "heading": "Formations Populaires",
+    "subtitle": "Nos programmes de formation les plus demandés",
+    "viewAll": "Voir les 72 formations",
+    "learnMore": "En savoir plus",
+    "bookThis": "Réserver cette formation"
+  },
+  "duration": "5 jours (09h00–17h00)",
+  "course": {
+    "price": "Prix",
+    "days": "5 jours",
+    "hours": "09h00–17h00",
+    "certificate": "Certificat de participation"
+  },
+  "how": {
+    "heading": "Comment ça marche",
+    "subtitle": "Du choix de la formation à l'obtention de votre certificat en 4 étapes simples",
+    "items": [
+      {
+        "title": "Choisissez une Formation",
+        "desc": "Parcourez notre catalogue de 72 formations et choisissez celle qui correspond à vos objectifs."
+      },
+      {
+        "title": "Contactez-nous / Réservez",
+        "desc": "Envoyez-nous votre réservation par téléphone, WhatsApp ou via le formulaire."
+      },
+      {
+        "title": "Suivez la Formation",
+        "desc": "Participez à une formation intensive de 5 jours (09h00–17h00) avec des travaux pratiques."
+      },
+      {
+        "title": "Recevez Votre Certificat",
+        "desc": "Terminez la formation et obtenez votre certificat officiel de participation."
+      }
+    ]
+  },
+  "testimonials": {
+    "heading": "Ce que disent nos stagiaires",
+    "subtitle": "Quelques témoignages d'exemple (à remplacer par les vrais)",
+    "sampleNote": "Témoignage d'exemple",
+    "items": [
+      {
+        "name": "Amine B.",
+        "role": "Stagiaire Formation Full-Stack",
+        "text": "Une formation pratique qui m'a vraiment aidé à commencer à coder. Le petit groupe a fait toute la différence."
+      },
+      {
+        "name": "Sara M.",
+        "role": "Stagiaire Marketing Digital",
+        "text": "Cinq journées intensives pleines de contenu utile. J'ai obtenu mon certificat et j'ai commencé à travailler tout de suite."
+      },
+      {
+        "name": "Yacine K.",
+        "role": "Stagiaire Formation Réseaux",
+        "text": "Des explications claires et de vrais travaux pratiques. Je recommande vivement pour débuter en informatique."
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Prêt à commencer ?",
+    "subtitle": "Réservez votre place dès aujourd'hui — les places sont limitées à 15 étudiants par salle.",
+    "bookNow": "Réserver",
+    "whatsapp": "Contactez-nous sur WhatsApp"
+  },
+  "contactInfo": {
+    "heading": "Contactez-nous",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "email": "Email",
+    "hours": "Horaires d'ouverture",
+    "hoursValue": "Sam–Jeu : 09h00–18h00",
+    "addressValue": "Algérie",
+    "mapTitle": "Notre emplacement — Algérie"
+  },
+  "footer": {
+    "description": "Centre privé de formation professionnelle en Algérie. Formations professionnelles pratiques de 5 jours avec certificats de participation.",
+    "quickLinks": "Liens Rapides",
+    "contact": "Contact",
+    "followUs": "Suivez-nous",
+    "rights": "Tous droits réservés."
+  },
+  "coursesPage": {
+    "heading": "Nos Formations",
+    "subtitle": "72 formations pratiques dans 8 domaines — filtrez par catégorie, niveau ou recherchez.",
+    "searchPlaceholder": "Rechercher une formation…",
+    "allCategories": "Toutes les catégories",
+    "allLevels": "Tous les niveaux",
+    "results": "formations",
+    "noResults": "Aucune formation trouvée. Essayez de modifier vos filtres.",
+    "gridView": "Vue grille",
+    "listView": "Vue liste",
+    "bookThis": "Réserver cette formation"
+  },
+  "booking": {
+    "heading": "Réserver une Formation",
+    "subtitle": "Remplissez le formulaire ci-dessous et nous confirmerons votre inscription dès que possible.",
+    "fullName": "Nom Complet",
+    "fullNamePh": "Votre nom complet",
+    "phone": "Numéro de Téléphone",
+    "phonePh": "Votre numéro de téléphone",
+    "email": "Email",
+    "emailPh": "Votre adresse email",
+    "course": "Formation",
+    "coursePh": "Sélectionner une formation",
+    "startDate": "Date de Début Souhaitée",
+    "notes": "Message / Remarques",
+    "notesPh": "Une question ou une information supplémentaire…",
+    "submit": "Envoyer la Demande de Réservation",
+    "sending": "Envoi en cours…",
+    "success": "Merci ! Votre demande de réservation a été envoyée. Nous vous contacterons rapidement.",
+    "error": "Une erreur est survenue. Veuillez réessayer ou nous contacter directement sur WhatsApp.",
+    "orWhatsApp": "Ou contactez-nous directement sur WhatsApp",
+    "whatsappMsg": "Bonjour ISFD, je souhaite réserver une place dans la formation"
+  },
+  "contactPage": {
+    "heading": "Contactez-nous",
+    "subtitle": "Nous sommes là pour vous aider — envoyez-nous un message ou contactez-nous directement.",
+    "name": "Nom",
+    "namePh": "Votre nom",
+    "email": "Email",
+    "emailPh": "Votre email",
+    "subject": "Sujet",
+    "subjectPh": "Sujet de votre message",
+    "message": "Message",
+    "messagePh": "Votre message…",
+    "submit": "Envoyer le Message",
+    "sending": "Envoi en cours…",
+    "success": "Merci ! Votre message a été envoyé. Nous vous répondrons dès que possible.",
+    "error": "Une erreur est survenue. Veuillez réessayer ou nous contacter sur WhatsApp."
+  },
+  "aboutPage": {
+    "heading": "À propos de l'ISFD",
+    "subtitle": "Institut Supérieur de Formation Digitale",
+    "missionTitle": "Notre Mission",
+    "mission": "Offrir une formation numérique accessible, pratique et professionnelle à la jeunesse à travers toute l'Algérie, en comblant l'écart entre l'éducation et les besoins réels du marché du travail.",
+    "visionTitle": "Notre vision",
+    "vision": "Devenir le centre de formation de référence pour les compétences digitales en Algérie, reconnu pour la qualité de ses programmes et la réussite de ses stagiaires.",
+    "facilitiesTitle": "Nos Équipements",
+    "facilitiesSubtitle": "Un environnement de formation moderne",
+    "facilities": [
+      {
+        "title": "3 Salles de Formation",
+        "desc": "Chaque salle est entièrement équipée d'un vidéoprojecteur et d'un tableau blanc."
+      },
+      {
+        "title": "Petits Groupes",
+        "desc": "Maximum 15 étudiants par salle pour un apprentissage efficace."
+      },
+      {
+        "title": "Apprentissage Pratique",
+        "desc": "Exercices pratiques et scénarios réels dans chaque formation."
+      }
+    ],
+    "instructorTitle": "Notre Formateur",
+    "instructorName": "Nom de votre formateur",
+    "instructorBio": "Professionnel expérimenté avec des années de pratique dans le domaine du digital, passionné par l'enseignement et le partage de connaissances pratiques. (Bio d'exemple — à remplacer par les informations réelles du formateur.)",
+    "galleryTitle": "Galerie",
+    "gallerySubtitle": "Un aperçu de notre centre",
+    "galleryPlaceholder": "Placeholder photo"
+  },
+  "levels": {
+    "beginner": "Débutant",
+    "intermediate": "Intermédiaire",
+    "advanced": "Avancé"
+  },
+  "categories": {
+    "software": "Développement Web & Logiciel",
+    "networking": "Réseaux & Cybersécurité",
+    "data": "Données & Intelligence Artificielle",
+    "marketing": "Marketing Digital & E-commerce",
+    "design": "Design & Créativité",
+    "erp": "ERP & Gestion d'Entreprise",
+    "cloud": "Cloud & Infrastructure",
+    "other": "Autres Spécialités"
+  },
+  "language": "Langue",
+  "menu": "Menu",
+  "close": "Fermer",
+  "verifier": {
+    "heading": "Vérification de certificat",
+    "subtitle": "Scannez le QR code de votre certificat ou saisissez son numéro pour vérifier son authenticité auprès d'ISFD Laghouat.",
+    "idle": "Saisissez un numéro de certificat ci-dessus, ou ouvrez le lien du QR code imprimé sur votre certificat.",
+    "loading": "Vérification en cours…",
+    "proud": "{{center}} est fier que {{name}} ait participé et complété avec succès cette formation « {{formation}} » d'une durée de {{duration}} ({{hours}}).",
+    "badge": "Vérifié & Authentique",
+    "badgeDesc": "Ce certificat a été délivré et autorisé numériquement par ISFD Laghouat, Algérie.",
+    "revoked": "Certificat révoqué",
+    "revokedDesc": "Ce numéro de certificat a été révoqué par ISFD Laghouat et n'est plus valide. Contactez l'institut pour plus d'informations.",
+    "notFound": "Certificat introuvable",
+    "notFoundDesc": "Aucun certificat ne correspond à ce numéro dans le registre d'ISFD Laghouat. Vérifiez le numéro et réessayez.",
+    "error": "Vérification impossible pour le moment. Veuillez réessayer dans quelques instants.",
+    "lookupPh": "Numéro du certificat, ex. CERT-ISFD-2026-00014",
+    "lookupBtn": "Vérifier",
+    "print": "Imprimer / Enregistrer PDF",
+    "shareHint": "Ajoutez ce lien à votre CV ou à votre profil LinkedIn — les employeurs pourront l'ouvrir pour confirmer que votre certificat est authentique et délivré par ISFD.",
+    "official": "Diplôme officiel",
+    "duration": "Durée",
+    "hours": "Volume horaire",
+    "period": "Période",
+    "days": "jours",
+    "hoursUnit": "heures",
+    "issuedAt": "Fait à {{city}}, le {{date}}",
+    "tel": "Tél : {{value}}",
+    "email": "Email : {{value}}",
+    "director": "Le Directeur",
+    "num": "N°",
+    "verifyCaption": "Scannez pour vérifier l'authenticité",
+    "dName": "Stagiaire",
+    "dFormation": "Formation",
+    "dNumber": "N° certificat",
+    "dIssue": "Date d'émission",
+    "tpl": {
+      "title_attestation_participation": "ATTESTATION DE PARTICIPATION",
+      "title_certificat_formation": "CERTIFICAT DE FORMATION",
+      "title_certificat_reussite": "CERTIFICAT DE RÉUSSITE",
+      "body_attestation_participation": "{center} est fier que {name}, né(e) le {birth} à {place}, ait participé à cette formation avec dévouement et engagement :",
+      "body_certificat_formation": "{center} est fier que {name}, né(e) le {birth} à {place}, ait complété avec succès cette formation de {duration}, totalisant {hours} d'apprentissage :",
+      "body_certificat_reussite": "{center} est fier que {name}, né(e) le {birth} à {place}, ait brillamment réussi cette formation de {duration} avec {hours} d'apprentissage :"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Test / preview artifacts (not part of the site)
+CERT-*.pdf
+certificat-apercu-fr.html
+verification-apercu-fr.html
